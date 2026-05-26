@@ -1,0 +1,8 @@
+{
+  "name": "蓝河超市 BLUE HIPPO MART",
+  "description": "新鲜生活 每一天 - 高品质生鲜超市电商平台",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
